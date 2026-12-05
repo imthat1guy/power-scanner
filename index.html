@@ -8,27 +8,30 @@
      Neural Band / captouch input (arrow keys, Enter, Escape) to this page. -->
 <meta name="viewport" content="width=600, height=600, initial-scale=1.0">
 <meta name="mrbd-web-app-capable" content="yes">
-<meta name="description" content="A joke scanner for Meta Ray-Ban Display glasses. Pinch to read a random power level off whoever you are looking at.">
+<meta name="description" content="A joke scanner for Meta Ray-Ban Display glasses. Pinch to read a random power level off whoever you are looking at, name the target, and keep every reading in a log.">
 <title>Power Scanner HUD</title>
 <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
 <style>
 @font-face{font-family:"Chakra Petch";font-weight:500;font-style:normal;font-display:block;src:url(data:font/woff2;base64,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) format("woff2")}
 @font-face{font-family:"Chakra Petch";font-weight:700;font-style:normal;font-display:block;src:url(data:font/woff2;base64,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) format("woff2")}
-/* Layout: one fixed 600x600 stage, the glasses display. The lens is additive, so pure black is
-   see-through: the page stays #000, HUD text sits on it with no fill, only the button is a surface.
-   Single theme by choice. Nothing animates at rest (30 Hz panel, battery). */
+/* Layout: one fixed 600x600 stage, the glasses display, holding two screens: the scanner and the log.
+   The lens is additive, so pure black is see-through: the page stays #000, HUD text sits on it with no
+   fill, and only controls and the selected log row are surfaces. Single theme by choice.
+   Nothing animates at rest (30 Hz panel, battery). */
 :root{--amber:#ffb020;--ink:#fff1d6;--label:#d6b37a;--ice:#7fe7ff;--hot:#ff6a4d;--surface:#1c1e21;--edge:#4a4f57;
   --display:"Chakra Petch","Trebuchet MS",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;height:100%;background:#000;overflow:hidden}
 body{position:relative;display:flex;align-items:center;justify-content:center;color:var(--ink);font-family:var(--display);font-weight:500}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* stage: 24px safe margin all round */
-#stage{position:relative;flex:none;width:600px;height:600px;padding:24px;display:flex;flex-direction:column;gap:14px;background:#000;overflow:hidden}
+/* stage: 24px safe margin all round; one screen visible at a time */
+#stage{position:relative;flex:none;width:600px;height:600px;padding:24px;background:#000;overflow:hidden}
+.screen{height:100%;display:flex;flex-direction:column;gap:14px}
 
-/* top bar */
+/* top bar, shared by both screens */
 .top{flex:none;height:24px;display:flex;align-items:center;justify-content:space-between;font-size:16px;line-height:24px;letter-spacing:.16em;text-transform:uppercase;color:var(--label);white-space:nowrap}
 .top b{font-weight:700;font-size:18px;letter-spacing:.24em;color:var(--amber)}
 #status{color:var(--ice);min-width:120px;text-align:right}
@@ -69,15 +72,45 @@ body{position:relative;display:flex;align-items:center;justify-content:center;co
 .stat i{display:block;height:4px;margin-top:6px;background:#3a3122}
 .stat i u{display:block;height:4px;background:var(--amber);transition:width .4s ease-out}
 
-/* the one focus target: 88px, the glasses' standard control height */
-#scan{flex:none;width:100%;height:88px;display:flex;align-items:center;justify-content:center;gap:14px;background:var(--surface);color:var(--ink);
-  border:2px solid var(--edge);border-radius:20px;font-family:var(--display);font-weight:700;font-size:24px;line-height:1;letter-spacing:.2em;text-transform:uppercase;
-  cursor:pointer;-webkit-appearance:none;appearance:none;transition:transform .1s,border-color .3s,box-shadow .3s}
-#scan:focus{outline:none;border-color:var(--amber);box-shadow:0 0 18px rgba(255,176,32,.45)}
-#scan:active{transform:scale(.97)}
+/* dock: the three focus targets, 88px tall (the glasses' standard control height) */
+.dock{flex:none;height:88px;display:flex;gap:10px}
+.ctl{height:88px;min-width:0;background:var(--surface);color:var(--ink);border:2px solid var(--edge);border-radius:20px;
+  font-family:var(--display);font-weight:700;line-height:1;text-transform:uppercase;-webkit-appearance:none;appearance:none;
+  transition:transform .1s,border-color .3s,box-shadow .3s}
+.ctl:focus{outline:none;border-color:var(--amber);box-shadow:0 0 18px rgba(255,176,32,.45)}
+button.ctl{cursor:pointer}
+button.ctl:active{transform:scale(.97)}
+#name{flex:0 0 190px;width:190px;padding:0 16px;font-size:20px;letter-spacing:.06em;text-overflow:ellipsis;caret-color:var(--amber)}
+#name::placeholder{color:var(--label);opacity:1}
+#name:disabled{opacity:.5}
+#scan{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:12px;font-size:24px;letter-spacing:.2em}
 #scan .dot{flex:none;width:14px;height:14px;border-radius:50%;background:var(--amber)}
 .scanning #scan .dot{background:var(--hot);animation:blink .4s steps(2,start) infinite}
 @keyframes blink{50%{opacity:.2}}
+#log{flex:0 0 120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:20px;letter-spacing:.18em}
+#log b{font-weight:500;font-size:16px;letter-spacing:.08em;color:var(--label)}
+
+/* log screen */
+#logTitle,#sort{cursor:pointer}
+#sort{color:var(--ice)}
+#saved.warn{color:var(--hot)}
+#list{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:6px;outline:none}
+.row{flex:none;height:62px;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:30px 22px;align-content:center;column-gap:14px;
+  padding:0 14px;border:2px solid transparent;border-radius:14px;cursor:pointer}
+.row.sel{background:var(--surface);border-color:var(--amber);box-shadow:0 0 14px rgba(255,176,32,.35)}
+.row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .nm{font-weight:700;font-size:20px;line-height:30px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.row .lv{font-weight:700;font-size:24px;line-height:30px;text-align:right;color:var(--amber)}
+.row .tr{font-size:16px;line-height:22px;letter-spacing:.1em;text-transform:uppercase;color:var(--ice)}
+.row .dt{font-size:16px;line-height:22px;letter-spacing:.06em;text-transform:uppercase;text-align:right;color:var(--label)}
+.row.unnamed .nm{font-weight:500;color:var(--label)}
+.row.over .lv{color:var(--hot)}
+.row.act .nm{color:var(--hot)}
+.row.act .tr{color:var(--label)}
+.empty{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
+.empty b{font-weight:700;font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.empty span{font-size:16px;letter-spacing:.06em;color:var(--label)}
+.foot{flex:none;height:22px;display:flex;justify-content:space-between;gap:12px;font-size:16px;line-height:22px;letter-spacing:.04em;color:var(--label);white-space:nowrap}
 
 /* laptop preview only: the glasses viewport is exactly 600x600, so none of this shows there */
 #keys{display:none}
@@ -90,80 +123,135 @@ body{position:relative;display:flex;align-items:center;justify-content:center;co
 <body>
 
 <main id="stage">
-  <div class="top">
-    <b>SCAN-R</b>
-    <span id="rig" class="rig"></span>
-    <span id="status">Ready</span>
-  </div>
 
-  <div class="scope" aria-hidden="true">
-    <svg viewBox="0 0 256 256" width="256" height="256">
-      <path class="s-amber" stroke-width="3" d="M18 58V18h40M198 18h40v40M238 198v40h-40M58 238H18v-40"/>
-      <circle class="ring s-label" cx="128" cy="128" r="86" stroke-width="2" stroke-dasharray="4 12"/>
-      <circle class="s-amber" cx="128" cy="128" r="60" stroke-width="1.5" opacity=".75"/>
-      <path class="sweep s-hot" stroke-width="3" d="M128 128V42"/>
-      <path class="s-ice" stroke-width="2" d="M128 107v13M128 136v13M107 128h13M136 128h13"/>
-      <path class="s-label" stroke-width="2" d="M128 3v11M128 242v11M3 128h11M242 128h11"/>
-    </svg>
-  </div>
+  <!-- screen 1: the scanner -->
+  <section id="home" class="screen">
+    <div class="top">
+      <b>SCAN-R</b>
+      <span id="rig" class="rig"></span>
+      <span id="status">Ready</span>
+    </div>
 
-  <div class="read">
-    <div class="lvl"><small>Power level</small><span id="num"><span class="d">4</span><span class="c">,</span><span class="d">2</span><span class="d">1</span><span class="d">7</span></span></div>
-    <div class="tier"><div id="tier">Gym
+    <div class="scope" aria-hidden="true">
+      <svg viewBox="0 0 256 256" width="256" height="256">
+        <path class="s-amber" stroke-width="3" d="M18 58V18h40M198 18h40v40M238 198v40h-40M58 238H18v-40"/>
+        <circle class="ring s-label" cx="128" cy="128" r="86" stroke-width="2" stroke-dasharray="4 12"/>
+        <circle class="s-amber" cx="128" cy="128" r="60" stroke-width="1.5" opacity=".75"/>
+        <path class="sweep s-hot" stroke-width="3" d="M128 128V42"/>
+        <path class="s-ice" stroke-width="2" d="M128 107v13M128 136v13M107 128h13M136 128h13"/>
+        <path class="s-label" stroke-width="2" d="M128 3v11M128 242v11M3 128h11M242 128h11"/>
+      </svg>
+    </div>
+
+    <div class="read">
+      <div class="lvl"><small>Power level</small><span id="num"><span class="d">4</span><span class="c">,</span><span class="d">2</span><span class="d">1</span><span class="d">7</span></span></div>
+      <div class="tier"><div id="tier">Gym
 regular</div><div id="tag">Sample reading</div></div>
-  </div>
+    </div>
 
-  <div class="stats">
-    <div class="stat"><p>Aura <b id="v0">62%</b></p><i><u id="b0" style="width:62%"></u></i></div>
-    <div class="stat"><p>Stamina <b id="v1">48%</b></p><i><u id="b1" style="width:48%"></u></i></div>
-    <div class="stat"><p>Snacks <b id="v2">91%</b></p><i><u id="b2" style="width:91%"></u></i></div>
-  </div>
+    <div class="stats">
+      <div class="stat"><p>Aura <b id="v0">62%</b></p><i><u id="b0" style="width:62%"></u></i></div>
+      <div class="stat"><p>Stamina <b id="v1">48%</b></p><i><u id="b1" style="width:48%"></u></i></div>
+      <div class="stat"><p>Snacks <b id="v2">91%</b></p><i><u id="b2" style="width:91%"></u></i></div>
+    </div>
 
-  <button id="scan" class="focusable" type="button"><span class="dot"></span><span id="scanLabel">Pinch to scan</span></button>
+    <div class="dock">
+      <input id="name" class="ctl focusable" type="text" maxlength="24" placeholder="Scan first" disabled
+             autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-label="Name for this reading">
+      <button id="scan" class="ctl focusable" type="button"><span class="dot"></span><span>Scan</span></button>
+      <button id="log" class="ctl focusable" type="button" aria-label="Open the scan log"><span>Log</span><b id="count">0</b></button>
+    </div>
+  </section>
+
+  <!-- screen 2: the log of every saved reading -->
+  <section id="logview" class="screen" hidden>
+    <div class="top">
+      <b id="logTitle">Scan log</b>
+      <span id="saved">0 saved</span>
+      <span id="sort">&lt; Newest &gt;</span>
+    </div>
+    <div id="list" class="focusable" tabindex="0" role="listbox" aria-label="Saved readings"></div>
+    <div class="foot"><span id="hint"></span><span id="pos"></span></div>
+  </section>
+
   <p id="say" class="sr" aria-live="polite"></p>
 </main>
 
-<p id="keys">Laptop preview. Enter = pinch. Left / Right = past readings. Up / Down = rig the next scan.<br>Readings are random. For laughs only.</p>
+<p id="keys">Laptop preview. Enter = pinch · Left/Right = move · Up/Down on Scan = rig · Esc = back<br>Readings are random and are saved in this browser only. For laughs only.</p>
 
 <script>
 (function () {
   'use strict';
   function $(id) { return document.getElementById(id); }
-  var stage = $('stage'), btn = $('scan'), btnLabel = $('scanLabel'), numEl = $('num'), tierEl = $('tier'),
-      tagEl = $('tag'), statusEl = $('status'), rigEl = $('rig'), say = $('say');
+  function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
 
-  var KEY = 'power-scanner-log', MAX = 8, OVER = 120000, DUR = 1600;
+  var stage = $('stage'), homeEl = $('home'), logEl = $('logview'), nameEl = $('name'), scanBtn = $('scan'), logBtn = $('log'),
+      countEl = $('count'), numEl = $('num'), tierEl = $('tier'), tagEl = $('tag'), statusEl = $('status'), rigEl = $('rig'), say = $('say'),
+      listEl = $('list'), titleEl = $('logTitle'), savedEl = $('saved'), sortEl = $('sort'), hintEl = $('hint'), posEl = $('pos');
+
+  var DBKEY = 'power-scanner-db', OLDKEY = 'power-scanner-log', CAP = 20000, NAMEMAX = 24, OVER = 120000, DUR = 1600, VIS = 7;
   var TIERS = [[50, 'House', 'plant'], [300, 'Sleepy', 'intern'], [1500, 'Weekend', 'warrior'], [8000, 'Gym', 'regular'],
                [40000, 'Mini', 'boss'], [OVER, 'Final', 'boss'], [Infinity, 'Sensor', 'overload']];
-  var SAMPLE = { n: 4217, s: [62, 48, 91] };
+  var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var SAMPLE = { id: 0, n: 4217, s: [62, 48, 91], t: 0, name: '' };
 
-  var log = load(), view = 0, rig = 0, busy = false, lastTrigger = 0, timer = null, pending = null, actx = null;
+  var db = { seq: 0, items: [] }, saveFailed = false, saveTimer = null;       /* items: newest first */
+  var cur = null, lockedId = 0, fromLog = false, screen = 'home';              /* cur: the reading on the scanner screen */
+  var rig = 0, busy = false, lastTrigger = 0, timer = null, pending = null, actx = null, typed = false;
+  var sortMode = 'new', order = [], sel = 0, topRow = 0, eraseArmed = false;
   var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
-  /* ---- storage: the last few readings survive closing the app ---- */
-  function load() {
-    try {
-      var a = JSON.parse(localStorage.getItem(KEY));
-      if (!Array.isArray(a)) return [];
-      return a.filter(function (e) {
-        return e && typeof e.n === 'number' && isFinite(e.n) && e.n > 0 && Array.isArray(e.s) && e.s.length === 3;
-      }).slice(0, MAX);
-    } catch (err) { return []; }
+  /* ---- the database: every reading, kept in this app's own storage on the glasses ---- */
+  function pc(v) { v = Math.round(Number(v)); return isFinite(v) ? Math.max(0, Math.min(100, v)) : 0; }
+  function tidy(s) { return String(s == null ? '' : s).replace(/\s+/g, ' ').replace(/^ /, '').slice(0, NAMEMAX); }
+  function clean(e) {
+    if (!e || typeof e.n !== 'number' || !isFinite(e.n) || e.n < 1) return null;
+    var s = Array.isArray(e.s) ? e.s : [];
+    return { id: 0, n: Math.floor(e.n), s: [pc(s[0]), pc(s[1]), pc(s[2])],
+             t: typeof e.t === 'number' && isFinite(e.t) && e.t > 0 ? e.t : 0,
+             name: typeof e.name === 'string' ? tidy(e.name).replace(/ $/, '') : '' };
   }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (err) {} }
+  function loadDb() {
+    var d = { seq: 0, items: [] }, seen = {}, dirty = false, raw = null, old = null;
+    function add(e, keepId) {
+      var r = clean(e); if (!r) { dirty = true; return; }
+      if (keepId && typeof e.id === 'number' && e.id > 0 && !seen[e.id]) { r.id = Math.floor(e.id); seen[r.id] = 1; if (r.id > d.seq) d.seq = r.id; }
+      d.items.push(r);
+    }
+    try { raw = JSON.parse(localStorage.getItem(DBKEY)); } catch (err) { raw = null; }
+    if (raw && Array.isArray(raw.items)) {
+      raw.items.forEach(function (e) { add(e, true); });
+      if (typeof raw.seq === 'number' && isFinite(raw.seq) && raw.seq > d.seq) d.seq = Math.floor(raw.seq);
+    }
+    try { old = JSON.parse(localStorage.getItem(OLDKEY)); } catch (err) { old = null; }
+    if (Array.isArray(old)) { old.forEach(function (e) { add(e, false); }); dirty = true; }   /* the first version's 8-reading log */
+    d.items.forEach(function (r) { if (!r.id) { r.id = ++d.seq; dirty = true; } });
+    if (d.items.length > CAP) { d.items.length = CAP; dirty = true; }
+    db = d;
+    if (dirty && d.items.length) saveNow();
+    if (old !== null && !saveFailed) { try { localStorage.removeItem(OLDKEY); } catch (err) {} }
+  }
+  function saveNow() {
+    if (saveTimer) { clearTimeout(saveTimer); saveTimer = null; }
+    try { localStorage.setItem(DBKEY, JSON.stringify({ v: 1, seq: db.seq, items: db.items })); saveFailed = false; }
+    catch (err) { saveFailed = true; }
+  }
+  function saveSoon() { if (!saveTimer) saveTimer = setTimeout(function () { saveTimer = null; saveNow(); }, 400); }
 
-  /* ---- drawing ---- */
+  /* ---- drawing the scanner screen ---- */
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function tierOf(n) { for (var i = 0; i < TIERS.length; i++) if (n < TIERS[i][0]) return TIERS[i]; return TIERS[TIERS.length - 1]; }
   function pct() { return Math.round(5 + Math.random() * 95); }
+  function when(t) {
+    if (!t) return 'Earlier scan';
+    var d = new Date(t), h = d.getHours(), m = d.getMinutes(), ap = h < 12 ? 'AM' : 'PM';
+    if (d.getFullYear() !== new Date().getFullYear()) return MON[d.getMonth()] + ' ' + d.getDate() + ' ' + d.getFullYear();
+    h = h % 12 || 12;
+    return MON[d.getMonth()] + ' ' + d.getDate() + ' ' + h + ':' + (m < 10 ? '0' : '') + m + ' ' + ap;
+  }
   function setNum(text) {            /* one span per character: fixed-width cells while the ticker runs */
     while (numEl.firstChild) numEl.removeChild(numEl.firstChild);
-    for (var i = 0; i < text.length; i++) {
-      var s = document.createElement('span');
-      s.className = text.charAt(i) === ',' ? 'c' : 'd';
-      s.textContent = text.charAt(i);
-      numEl.appendChild(s);
-    }
+    for (var i = 0; i < text.length; i++) numEl.appendChild(el('span', text.charAt(i) === ',' ? 'c' : 'd', text.charAt(i)));
   }
   function render(entry, tag, status) {
     var t = tierOf(entry.n), over = entry.n >= OVER;
@@ -172,16 +260,19 @@ regular</div><div id="tag">Sample reading</div></div>
     tagEl.textContent = tag;
     statusEl.textContent = status;
     if (over) stage.classList.add('over'); else stage.classList.remove('over');
-    for (var i = 0; i < 3; i++) {
-      var p = Math.max(0, Math.min(100, Math.round(Number(entry.s[i]) || 0)));
-      $('b' + i).style.width = p + '%';
-      $('v' + i).textContent = p + '%';
-    }
+    for (var i = 0; i < 3; i++) { var p = pc(entry.s[i]); $('b' + i).style.width = p + '%'; $('v' + i).textContent = p + '%'; }
   }
-  function showView() {
-    if (!log.length) { render(SAMPLE, 'Sample reading', 'Ready'); return; }
-    if (view === 0) render(log[0], 'Last reading', 'Ready');
-    else render(log[view], 'Log ' + (view + 1) + ' of ' + log.length, 'Log');
+  function showHome() {
+    countEl.textContent = db.items.length > 9999 ? '9999+' : String(db.items.length);
+    if (!cur) {
+      render(SAMPLE, 'Sample reading', 'Ready');
+      nameEl.value = ''; nameEl.placeholder = 'Scan first'; nameEl.disabled = true;
+      return;
+    }
+    var latest = db.items[0] === cur, fresh = cur.id === lockedId;
+    render(cur, fresh ? (cur.n >= OVER ? 'Off the chart' : 'Target locked') : latest ? 'Last reading' : when(cur.t),
+           fresh ? 'Locked' : latest ? 'Ready' : 'Saved');
+    nameEl.disabled = false; nameEl.placeholder = 'Name it'; nameEl.value = cur.name || '';
   }
   function drawRig() {
     rigEl.className = rig > 0 ? 'rig up' : rig < 0 ? 'rig down' : 'rig';
@@ -213,11 +304,15 @@ regular</div><div id="tag">Sample reading</div></div>
   }
 
   /* ---- the scan ---- */
-  function scan() {
+  function once() {                  /* a pinch can arrive as Enter and as a click: count it one time */
     var now = Date.now();
-    if (busy || now - lastTrigger < 350) return;      /* a pinch can arrive as Enter and as a click */
-    lastTrigger = now; busy = true; view = 0;
-    var lo = 1, span = 4.3;                            /* 10 to about 200,000, log-spread */
+    if (now - lastTrigger < 350) return false;
+    lastTrigger = now; return true;
+  }
+  function scan() {
+    if (busy || screen !== 'home' || !once()) return;
+    busy = true; fromLog = false;
+    var start = Date.now(), lo = 1, span = 4.3;        /* 10 to about 200,000, log-spread */
     if (rig > 0) { lo = 4.3; span = 1.1; } else if (rig < 0) { lo = 1; span = 1.3; }
     var entry = { n: Math.floor(Math.pow(10, lo + Math.random() * span)), s: [pct(), pct(), pct()] };
     rig = 0; drawRig();
@@ -226,63 +321,215 @@ regular</div><div id="tag">Sample reading</div></div>
     statusEl.textContent = 'Scanning';
     tierEl.textContent = 'Reading\ntarget';
     tagEl.textContent = 'Hold still';
-    btnLabel.textContent = 'Scanning';
+    focusEl(scanBtn);
+    nameEl.value = ''; nameEl.disabled = true;
     if (reduce) { audio(); finish(false); return; }
     tone([[440, 0, 0.07], [554, 0.4, 0.07], [659, 0.8, 0.07], [784, 1.2, 0.07]]);
     timer = setInterval(function () {                  /* ~15 updates a second, well inside the 30 Hz panel */
-      var k = (Date.now() - now) / DUR;
+      var k = (Date.now() - start) / DUR;
       if (k >= 1) { finish(false); return; }
       setNum(fmt(Math.max(1, Math.floor(Math.random() * entry.n * (0.25 + k)))));
     }, 66);
   }
   function finish(quiet) {
     if (timer) { clearInterval(timer); timer = null; }
-    var entry = pending; pending = null;
-    if (!entry) { busy = false; return; }
-    log.unshift(entry); if (log.length > MAX) log.length = MAX; save();
-    var over = entry.n >= OVER, t = tierOf(entry.n);
+    var p = pending; pending = null;
+    if (!p) { busy = false; return; }
+    var rec = { id: ++db.seq, n: p.n, s: p.s, t: Date.now(), name: '' };
+    db.items.unshift(rec); if (db.items.length > CAP) db.items.length = CAP;
+    saveNow();
+    cur = rec; lockedId = rec.id;
     stage.classList.remove('scanning');
-    btnLabel.textContent = 'Pinch to scan';
-    render(entry, over ? 'Off the chart' : 'Target locked', 'Locked');
-    say.textContent = over ? 'Sensor overload. Reading off the chart.' : 'Power level ' + fmt(entry.n) + '. ' + t[1] + ' ' + t[2] + '.';
+    showHome();
+    var over = rec.n >= OVER, t = tierOf(rec.n);
+    say.textContent = over ? 'Sensor overload. Reading off the chart.' : 'Power level ' + fmt(rec.n) + '. ' + t[1] + ' ' + t[2] + '.';
     if (!quiet) tone(over ? [[196, 0, 0.25], [147, 0.22, 0.35]] : [[988, 0, 0.12], [1319, 0.1, 0.22]]);
     busy = false;
   }
 
-  /* ---- input: the Neural Band and temple strip arrive as arrow keys, Enter and Escape ---- */
-  function focusScan() { try { btn.focus({ preventScroll: true }); } catch (err) { try { btn.focus(); } catch (e2) {} } }
-  btn.addEventListener('click', scan);
-  document.addEventListener('keydown', function (e) {
-    var k = e.key;
-    if (k === 'Enter' || k === ' ' || k === 'Spacebar') { e.preventDefault(); if (!e.repeat) scan(); return; }
-    if (k === 'ArrowLeft' || k === 'ArrowRight') {     /* flip through past readings */
-      e.preventDefault();
-      if (busy || !log.length) return;
-      view = k === 'ArrowLeft' ? Math.min(log.length - 1, view + 1) : Math.max(0, view - 1);
-      showView(); return;
+  /* ---- naming a reading: on the glasses a pinch on the focused field opens the voice / handwriting composer ---- */
+  function commitName() {
+    if (!cur) return;
+    var v = tidy(nameEl.value).replace(/ $/, '');
+    cur.name = v;
+    if (nameEl.value !== v) nameEl.value = v;
+    saveNow();
+    say.textContent = v ? 'Saved as ' + v + '.' : 'Name cleared.';
+  }
+  nameEl.addEventListener('focus', function () { typed = false; });
+  nameEl.addEventListener('input', function () { if (!cur) return; cur.name = tidy(nameEl.value).replace(/ $/, ''); saveSoon(); });
+  nameEl.addEventListener('change', commitName);
+
+  /* ---- the log screen ---- */
+  function buildOrder() {
+    order = db.items.slice();
+    if (sortMode === 'top') order.sort(function (a, b) { return (b.n - a.n) || (b.t - a.t) || (b.id - a.id); });
+  }
+  function total() { return order.length ? order.length + 1 : 0; }      /* the readings, then the erase row */
+  function readingRow(r, i) {
+    var d = el('div', 'row' + (i === sel ? ' sel' : '') + (r.n >= OVER ? ' over' : '') + (r.name ? '' : ' unnamed')), t = tierOf(r.n);
+    d.appendChild(el('span', 'nm', (sortMode === 'top' ? '#' + (i + 1) + ' ' : '') + (r.name || 'Unnamed')));
+    d.appendChild(el('span', 'lv', r.n >= OVER ? 'ERR' : fmt(r.n)));
+    d.appendChild(el('span', 'tr', t[1] + ' ' + t[2]));
+    d.appendChild(el('span', 'dt', when(r.t)));
+    return d;
+  }
+  function eraseRow(i) {
+    var d = el('div', 'row act' + (i === sel ? ' sel' : ''));
+    d.appendChild(el('span', 'nm', eraseArmed ? 'Pinch again to erase all ' + order.length : 'Erase all readings'));
+    d.appendChild(el('span', 'lv', ''));
+    d.appendChild(el('span', 'tr', 'This cannot be undone'));
+    d.appendChild(el('span', 'dt', ''));
+    return d;
+  }
+  function drawLog() {
+    var n = total(), i, d;
+    if (sel > n - 1) sel = n - 1;
+    if (sel < 0) sel = 0;
+    if (sel < topRow) topRow = sel;
+    if (sel > topRow + VIS - 1) topRow = sel - VIS + 1;
+    if (topRow > n - VIS) topRow = n - VIS;
+    if (topRow < 0) topRow = 0;
+    while (listEl.firstChild) listEl.removeChild(listEl.firstChild);
+    sortEl.textContent = sortMode === 'top' ? '< Highest >' : '< Newest >';
+    savedEl.textContent = saveFailed ? 'Not saving' : db.items.length + ' saved';
+    savedEl.className = saveFailed ? 'warn' : '';
+    if (!n) {
+      d = el('div', 'empty');
+      d.appendChild(el('b', '', 'Nothing saved yet'));
+      d.appendChild(el('span', '', 'Go back and scan someone.'));
+      listEl.appendChild(d);
+      hintEl.textContent = 'Use the back gesture to return.'; posEl.textContent = '';
+      listEl.removeAttribute('aria-activedescendant');
+      return;
     }
-    if (k === 'ArrowUp' || k === 'ArrowDown') {        /* arm a boost or a nerf for the next scan; repeat to disarm */
+    for (i = topRow; i < Math.min(n, topRow + VIS); i++) {
+      d = i < order.length ? readingRow(order[i], i) : eraseRow(i);
+      d.id = 'row' + i; d.setAttribute('data-i', String(i));
+      d.setAttribute('role', 'option'); d.setAttribute('aria-selected', i === sel ? 'true' : 'false');
+      listEl.appendChild(d);
+    }
+    listEl.setAttribute('aria-activedescendant', 'row' + sel);
+    if (sel < order.length) { hintEl.textContent = 'Pinch to open and name. Swipe sideways to sort.'; posEl.textContent = (sel + 1) + ' / ' + order.length; }
+    else { hintEl.textContent = eraseArmed ? 'Pinch again to erase. Swipe away to cancel.' : 'Pinch to erase every saved reading.'; posEl.textContent = ''; }
+  }
+  function openLog() {
+    if (busy) return;
+    screen = 'log'; fromLog = false; eraseArmed = false;
+    homeEl.hidden = true; logEl.hidden = false;
+    buildOrder();
+    var i = cur ? order.indexOf(cur) : -1;
+    sel = i >= 0 ? i : 0; topRow = Math.max(0, sel - 3);
+    drawLog(); focusEl(listEl);
+  }
+  function closeLog(target) {
+    screen = 'home'; eraseArmed = false;
+    logEl.hidden = true; homeEl.hidden = false;
+    showHome();
+    focusEl(target && !target.disabled ? target : scanBtn);
+  }
+  function toggleSort() {
+    eraseArmed = false;
+    sortMode = sortMode === 'new' ? 'top' : 'new';
+    buildOrder(); sel = 0; topRow = 0; drawLog();
+  }
+  function logEnter() {
+    if (!total() || !once()) return;
+    if (sel >= order.length) {                         /* the erase row: two pinches */
+      if (!eraseArmed) { eraseArmed = true; drawLog(); return; }
+      db.items = []; cur = null; lockedId = 0; eraseArmed = false;
+      saveNow(); buildOrder(); sel = 0; topRow = 0; drawLog();
+      say.textContent = 'All readings erased.';
+      return;
+    }
+    cur = order[sel]; lockedId = 0;
+    closeLog(nameEl);                                  /* open it on the scanner screen, ready to be named */
+    fromLog = true;
+  }
+  function logKey(e) {
+    var k = e.key;
+    if (k === 'ArrowUp' || k === 'ArrowDown') {
       e.preventDefault();
-      if (busy) return;
+      if (!total()) return;
+      eraseArmed = false; sel += k === 'ArrowUp' ? -1 : 1; drawLog(); return;
+    }
+    if (k === 'ArrowLeft' || k === 'ArrowRight') { e.preventDefault(); if (!e.repeat && total()) toggleSort(); return; }
+    if (k === 'Enter' || k === ' ' || k === 'Spacebar') { e.preventDefault(); if (!e.repeat) logEnter(); return; }
+    if (k === 'Escape') { e.preventDefault(); closeLog(logBtn); }
+  }
+
+  /* ---- input: the Neural Band and temple strip arrive as arrow keys, Enter and Escape ---- */
+  function focusEl(x) { try { x.focus({ preventScroll: true }); } catch (err) { try { x.focus(); } catch (e2) {} } }
+  function focusDefault() { focusEl(screen === 'log' ? listEl : scanBtn); }
+  function moveFocus(d) {
+    var o = nameEl.disabled ? [scanBtn, logBtn] : [nameEl, scanBtn, logBtn], i = o.indexOf(document.activeElement);
+    if (i < 0) i = o.indexOf(scanBtn);
+    focusEl(o[Math.max(0, Math.min(o.length - 1, i + d))]);
+  }
+  document.addEventListener('keydown', function (e) {
+    var k = e.key, a = document.activeElement;
+    if (screen === 'log') { logKey(e); return; }
+    if (k === 'Enter') {
+      if (a === nameEl) {                              /* on the glasses this pinch opens the composer: leave it to the system */
+        if (typed) { e.preventDefault(); commitName(); focusEl(scanBtn); }   /* a real keyboard was used: Enter finishes the name */
+        return;
+      }
+      e.preventDefault();
+      if (e.repeat) return;
+      if (a === logBtn) { if (once()) openLog(); } else scan();
+      return;
+    }
+    if (k === ' ' || k === 'Spacebar') {
+      if (a === nameEl) return;                        /* a space in the name */
+      e.preventDefault();
+      if (e.repeat) return;
+      if (a === logBtn) { if (once()) openLog(); } else scan();
+      return;
+    }
+    if (k === 'ArrowLeft' || k === 'ArrowRight') { e.preventDefault(); if (!busy) moveFocus(k === 'ArrowLeft' ? -1 : 1); return; }
+    if (k === 'ArrowUp' || k === 'ArrowDown') {        /* on Scan: arm a boost or a nerf for the next scan; repeat to disarm */
+      e.preventDefault();
+      if (busy || a === nameEl || a === logBtn) return;
       var want = k === 'ArrowUp' ? 1 : -1;
       rig = rig === want ? 0 : want; drawRig(); return;
     }
-    if (k === 'Escape' && !busy && (view !== 0 || rig !== 0)) {   /* back: leave the log or disarm */
-      e.preventDefault();
-      view = 0; rig = 0; drawRig(); showView();
+    if (k === 'Escape') {                              /* back: return to the log, or disarm; otherwise the system closes the app */
+      if (busy) return;
+      if (fromLog) { e.preventDefault(); openLog(); return; }
+      if (rig !== 0) { e.preventDefault(); rig = 0; drawRig(); }
+      return;
     }
-    /* Otherwise Escape is left alone: the system back gesture closes the app. */
+    if (a === nameEl && k && k.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) typed = true;
   });
-  document.addEventListener('keyup', function (e) { if (e.key === ' ' || e.key === 'Spacebar') e.preventDefault(); });
-  document.addEventListener('click', focusScan);
-  window.addEventListener('focus', focusScan);
+  document.addEventListener('keyup', function (e) {
+    if ((e.key === ' ' || e.key === 'Spacebar') && document.activeElement !== nameEl) e.preventDefault();
+  });
+  scanBtn.addEventListener('click', scan);
+  logBtn.addEventListener('click', function () { if (once()) openLog(); });
+  listEl.addEventListener('click', function (e) {
+    var r = e.target && e.target.closest ? e.target.closest('[data-i]') : null;
+    if (!r) { if (e.detail === 0) logEnter(); return; }               /* a pinch delivered as a click on the list itself */
+    var i = Number(r.getAttribute('data-i'));
+    if (i !== sel) { sel = i; eraseArmed = false; drawLog(); if (i >= order.length) return; }
+    logEnter();
+  });
+  sortEl.addEventListener('click', function () { if (total()) toggleSort(); });
+  titleEl.addEventListener('click', function () { closeLog(logBtn); });
+  document.addEventListener('click', function (e) {
+    var t = e.target, a = document.activeElement;
+    if (t && t.closest && t.closest('.focusable')) return;
+    if (!a || a === document.body || a === document.documentElement) focusDefault();
+  });
+  window.addEventListener('focus', function () { var a = document.activeElement; if (!a || a === document.body) focusDefault(); });
 
-  /* stop everything when the app is put away */
+  /* stop everything, and make sure the database is written, when the app is put away */
   document.addEventListener('visibilitychange', function () {
     if (!document.hidden) return;
     if (busy) finish(true);
+    if (saveTimer) saveNow();
     try { if (actx && actx.suspend) actx.suspend(); } catch (err) {}
   });
+  window.addEventListener('pagehide', function () { if (saveTimer) saveNow(); });
 
   /* laptop and phone preview: shrink the 600px stage into a smaller window. On the glasses the scale is 1. */
   function fit() {
@@ -291,7 +538,9 @@ regular</div><div id="tag">Sample reading</div></div>
   }
   window.addEventListener('resize', fit);
 
-  fit(); showView(); drawRig(); focusScan();
+  loadDb();
+  cur = db.items[0] || null;
+  fit(); showHome(); drawRig(); focusEl(scanBtn);
 })();
 </script>
 </body>
